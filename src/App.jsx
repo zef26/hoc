@@ -2,8 +2,6 @@ import {useState, useEffect} from 'react';
 import {Container} from 'react-bootstrap';
 import './App.css';
 import BaseComponent from 'bootstrap/js/dist/base-component';
-
-
 const whithSlider = (BaseComponent, getData) => {
     return (props) => {
         const  [slide, setSlide] = useState(0);
